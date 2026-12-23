@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Sivasanjay S',
   initials: 'SS',
-  photo: '', // put a picture in /public and write its path here, e.g. '/photo.jpg'
+  photo: '/IMG_4438.JPG', // put a picture in /public and write its path here, e.g. '/photo.jpg'
   location: 'Chennai, India',
   title: 'Software',
   roles: ['FullStack Developer', 'Engineer', 'Problem Solver'],
