@@ -27,7 +27,7 @@ export const projects = [
     title: 'Local events, approved before they go live',
     description: 'A community platform where residents submit events and an admin approves them before they’re published. It has a FullCalendar month view with event search and category filtering, a validated REST API storing events in MongoDB through Mongoose, and admin actions secured with JWT, protected routes and rate-limited login.',
     stack: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
-    link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24' },
+    link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24/Community_Calendar_Frontend' },
     screen: 'calendar',
   },
   {
@@ -43,7 +43,7 @@ export const projects = [
     title: 'A sign language app powered by machine learning',
     description: 'An ML-powered sign language web app, deployed with WebRTC.',
     stack: ['Machine learning', 'WebRTC'],
-    link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24' },
+    link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24/ISL' },
     screen: 'hand',
   },
 ]
