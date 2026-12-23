@@ -15,7 +15,7 @@ export default function Project({ project, index, last }) {
           <h2 className="project-title">{project.title}</h2>
           <p className="project-desc">{project.description}</p>
           <ul className="project-stack">{project.stack.map(s => <li key={s}>{s}</li>)}</ul>
-          <div className="project-btn"><Button href={project.link.url}>{project.link.label}</Button></div>
+          <div className="project-btn"><Button href={project.link.url}>{project.link.label}</Button><Button href={project.link.url}>{project.link.label}</Button></div>
         </div>
         <div className="project-preview">
           <div className="laptop" role="img" aria-label={label}>
