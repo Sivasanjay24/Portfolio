@@ -43,7 +43,7 @@ h1,h2,h3,h4,p{margin:0}
 .sphere canvas{display:block}
 .intro-text{z-index:1;pointer-events:none;position:relative}
 .intro-name{text-transform:uppercase;letter-spacing:.3em;color:var(--text-light);min-height:1.5em;margin-bottom:1.8rem;font-size:clamp(.95rem,1.4vw,1.15rem);font-weight:500}
-.intro-title{letter-spacing:-.02em;font-size:clamp(3.2rem,9vw,8.5rem);font-weight:500;line-height:1.05}
+.intro-title{letter-spacing:-.02em;font-size: clamp(2.25rem, 1.5rem + 5vw, 6rem);font-weight:500;line-height:1.05}
 .intro-title .row{align-items:baseline;gap:.25em;padding-bottom:.08em;display:flex;overflow:hidden}
 .intro-title .word,.intro-title .plus{transition:transform 1.2s cubic-bezier(.2,.8,.2,1);display:inline-block;transform:translateY(110%)}
 .intro-title .plus{color:var(--text-light);font-weight:400;transition-delay:.25s}
