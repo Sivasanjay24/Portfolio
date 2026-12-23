@@ -4,14 +4,14 @@ export const profile = {
   initials: 'SS',
   photo: '', // put a picture in /public and write its path here, e.g. '/photo.jpg'
   location: 'Chennai, India',
-  title: 'Full Stack',
-  roles: ['React.js', 'Node.js', 'Express', 'MongoDB'],
+  title: 'Software',
+  roles: ['FullStack Developer', 'Engineer', 'Problem Solver'],
   email: 'sanjaysanjith2004@gmail.com',
   about: [
-    'I’m Sivasanjay, a full stack developer from Chennai with a B.E. in Computer Science (2026). I build responsive web applications with React.js, Node.js, Express and MongoDB.',
-    'During my internship I worked on REST API design, cloud-based image management with Cloudinary and real-time UI updates. I want to deliver clean, user-focused products end to end.',
+    'Hi I’am a 2026 Computer Science and Engineering graduate with skills in C++, Java, Python, JavaScript, and MERN stack development, along with a strong foundation in Data Structures and Algorithms.',
+    'Full Stack Developer Intern at Zuntra Digital Private Limited, with hands-on experience building web applications. Passionate about problem-solving, learning new technologies, and developing real-world software solutions.',
   ],
-  contact: 'I’m open to Full Stack Developer roles. Have an opportunity or a project in mind? Drop me a line.',
+  contact: 'I’m open to Software/Full Stack Developer roles. Have an opportunity or a project in mind? Drop me a line.',
 }
 
 export const social = [
