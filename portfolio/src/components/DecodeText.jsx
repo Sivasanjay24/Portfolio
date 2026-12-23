@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { reducedMotion } from '../hooks.js'
 
-const GLYPHS = 'アイウエオカキクケコサシスセソ<>/{}#+'
+const GLYPHS = 's̵̙̫̰̯̉̈͑i̵̲̮̣̳͆v̶̦̆ä̷̪͙̭́́̕͘s̶̢͇͎̒́ä̷̠̉̾́n̸̡̬̥̓̆j̵̞̈́ă̸̠͚̬̼̕ŷ̶̰̰͝'
 
 // Scrambled characters settle into the text once `start` is true
 export default function DecodeText({ as: Tag = 'h2', text, start, ...props }) {
