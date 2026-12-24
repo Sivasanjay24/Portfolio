@@ -21,9 +21,12 @@ export default function Navbar({ theme, toggleTheme }) {
     <>
       <header className="navbar">
         <a className="logo" href="#intro" aria-label="Home">
-          <svg viewBox="0 0 48 32" className="monogram" aria-hidden="true">
-            <path d="M2 30 14 2h7L9 30Z" /><path d="M17 30 29 2h7L24 30Z" opacity=".55" /><path d="M32 30 44 2h2L34 30Z" />
-          </svg>
+          <svg viewBox="0 0 48 32" className="monogram" fill="currentColor" aria-hidden="true">
+  <path
+    transform="translate(9.8 0) skewX(-23)"
+    d="M8 2H34V9H15V12.5H34V30H8V23H27V19.5H8Z"
+  />
+</svg>
         </a>
         <nav className="nav-links" aria-label="Main">{LINKS.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</nav>
         <SocialLinks className="nav-icons" />

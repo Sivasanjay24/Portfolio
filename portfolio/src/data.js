@@ -29,6 +29,7 @@ export const projects = [
     stack: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
     link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24/Community_Calendar_Frontend' },
     screen: 'calendar',
+    demo: 'https://community-calendar-nine.vercel.app',
   },
   {
     name: 'Zuntra Digital · Internship',
@@ -45,6 +46,7 @@ export const projects = [
     stack: ['Machine learning', 'WebRTC'],
     link: { label: 'View GitHub', url: 'https://github.com/Sivasanjay24/ISL' },
     screen: 'hand',
+    demo: 'https://indiansignlanguageprj.streamlit.app/',
   },
 ]
 export const screensNote = 'Screens are illustrations, not screenshots.'

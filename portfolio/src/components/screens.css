@@ -1,0 +1,161 @@
+.m-ping {
+  animation: m-ping 2s infinite;
+}
+.m-caret {
+  display: inline-block;
+  width: 1px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: middle;
+  background: currentColor;
+  animation: m-blink 1s steps(1) infinite;
+}
+.m-blink {
+  animation: m-blink 1s steps(1) infinite;
+}
+
+.m-today {
+  outline: 1px solid #00e5ff;
+  outline-offset: -1px;
+}
+.m-pending {
+  outline: 1px dashed #ffb454;
+  outline-offset: -1px;
+  animation: m-blink 1s infinite;
+}
+.m-pop {
+  animation: m-pop 0.4s both cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.m-match {
+  box-shadow: 0 0 6px #00e5ff;
+}
+.m-slide {
+  animation: m-slide 0.4s ease-out;
+}
+.m-press {
+  transform: scale(0.92);
+  filter: brightness(1.4);
+}
+.m-btn {
+  transition:
+    transform 0.15s,
+    filter 0.15s;
+}
+
+.m-upload {
+  background-image: linear-gradient(
+    90deg,
+    rgb(255 255 255 / 0.35) var(--done),
+    transparent var(--done)
+  );
+}
+.m-art {
+  transition:
+    transform 0.4s,
+    box-shadow 0.4s;
+}
+.m-lift {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.35);
+}
+.m-like {
+  float: right;
+  color: #ff4f7a;
+}
+.m-sun {
+  animation: m-float 6s ease-in-out infinite alternate;
+}
+.m-wave {
+  animation: m-wave 4s ease-in-out infinite alternate;
+}
+.m-star {
+  animation: m-blink 2.4s ease-in-out infinite;
+}
+
+.m-word {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  z-index: 1;
+  font-weight: 700;
+  color: #00e5ff;
+  animation: m-slide 0.4s ease-out;
+}
+.m-scan {
+  animation: m-scan 2.4s ease-in-out infinite alternate;
+  opacity: 0.6;
+}
+.m-meter {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 3px;
+  height: 3px;
+  background: rgb(255 255 255 / 0.15);
+}
+.m-meter i {
+  display: block;
+  height: 100%;
+  background: #3ddc97;
+}
+
+@keyframes m-ping {
+  0% {
+    box-shadow: 0 0 0 0 rgb(61 220 151 / 0.7);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+@keyframes m-blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+@keyframes m-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+@keyframes m-slide {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+}
+@keyframes m-float {
+  to {
+    transform: translateY(3px);
+  }
+}
+@keyframes m-wave {
+  from {
+    transform: translateX(-5px);
+  }
+  to {
+    transform: translateX(5px);
+  }
+}
+@keyframes m-scan {
+  to {
+    transform: translateY(80px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m-ping,
+  .m-caret,
+  .m-blink,
+  .m-pending,
+  .m-pop,
+  .m-slide,
+  .m-sun,
+  .m-wave,
+  .m-star,
+  .m-word,
+  .m-scan {
+    animation: none;
+  }
+}
